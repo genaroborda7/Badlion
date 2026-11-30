@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Badlion Security | Enlace LoRaWAN</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+
+  <header class="sticky top-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+        <a href="index.html" class="flex items-center gap-3.5 group">
+  <!-- Forzamos la imagen a 56px de alto/ancho -->
+  <img src="img/badlion.png" alt="Badlion Security Logo" class="w-14 h-14 object-contain transition-transform group-hover:scale-105">
+  
+  <div class="flex flex-col">
+    <span class="text-xl font-bold tracking-wider text-amber-400 leading-none group-hover:text-amber-300 transition-colors">
+      BADLION <span class="text-white">SECURITY</span>
+    </span>
+    <span class="text-[10px] font-mono tracking-widest text-slate-400 mt-1 uppercase">
+      ALPHA 2.1.1
+    </span>
+  </div>
+</a>
+
+      <a href="index.html#arquitectura" class="text-sm text-slate-400 hover:text-white flex items-center gap-2">
+        <i data-lucide="arrow-left" class="w-4 h-4"></i> Volver al inicio
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6 py-16">
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-red-500/30 bg-red-500/10 text-red-400 text-xs font-semibold uppercase tracking-wider mb-6">
+      Red Anti-Sabotaje
+    </div>
+    <h1 class="text-4xl font-extrabold text-white mb-6">Enlace LoRaWAN</h1>
+
+    <div class="grid md:grid-cols-3 gap-8 mb-12">
+      <div class="p-6 bg-slate-900 border border-slate-800 rounded-xl">
+        <div class="text-red-400 mb-3"><i data-lucide="help-circle" class="w-8 h-8"></i></div>
+        <h3 class="text-lg font-bold text-white mb-2">¿Qué es?</h3>
+        <p class="text-slate-400 text-sm">Protocolo de comunicación por radiofrecuencia de ultra largo alcance y muy bajo consumo de energía inmune a interferencias habituales.</p>
+      </div>
+
+      <div class="p-6 bg-slate-900 border border-slate-800 rounded-xl">
+        <div class="text-red-400 mb-3"><i data-lucide="target" class="w-8 h-8"></i></div>
+        <h3 class="text-lg font-bold text-white mb-2">¿Para qué sirve?</h3>
+        <p class="text-slate-400 text-sm">Garantiza el envío de alertas críticas e información de sensores en caso de cortes intencionados de Wi-Fi, luz, cableado de fibra o inhibidores celular (Jammers).</p>
+      </div>
+
+      <div class="p-6 bg-slate-900 border border-slate-800 rounded-xl">
+        <div class="text-red-400 mb-3"><i data-lucide="settings" class="w-8 h-8"></i></div>
+        <h3 class="text-lg font-bold text-white mb-2">¿Cómo lo usamos?</h3>
+        <p class="text-slate-400 text-sm">Implementamos Gateways LoRaWAN con batería propia que mantienen los sensores perimetrales y pánicos conectados directo al centro de respuesta 24/7.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-12 border-t border-slate-800 text-center text-slate-500 text-sm">
+    <p>© 2026 Badlion Security. Más que seguridad, tu tranquilidad.</p>
+  </footer>
+  <script>lucide.createIcons();</script>
+</body>
+</html>
